@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple website deployed with Cloudflare Pages." />
+  <title>My First Cloudflare Deployment</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #172033;
+      background: linear-gradient(135deg, #eef5ff, #f7f0ff);
+    }
+    main {
+      width: min(100%, 620px);
+      padding: 48px 32px;
+      text-align: center;
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 16px 50px rgba(35, 50, 90, .12);
+    }
+    .tag {
+      display: inline-block;
+      padding: 7px 12px;
+      border-radius: 999px;
+      color: #155eef;
+      background: #eaf1ff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    h1 { margin: 20px 0 12px; font-size: clamp(28px, 6vw, 42px); }
+    p { color: #596579; line-height: 1.7; }
+    a {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      color: white;
+      background: #f48120;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    a:hover { background: #d96b0d; }
+    footer { margin-top: 28px; color: #8992a3; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">FIRST DEPLOYMENT</span>
+    <h1>Hello, Cloudflare Pages! ☁️</h1>
+    <p>
+      This simple website is hosted using Cloudflare Pages.
+      Edit this file, push your changes to GitHub, and watch your
+      website update automatically.
+    </p>
+    <a href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener">
+      Explore Cloudflare Pages
+    </a>
+    <footer>Built with HTML & CSS · No framework required</footer>
+  </main>
+</body>
+</html>
